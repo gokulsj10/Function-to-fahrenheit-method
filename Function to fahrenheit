@@ -1,0 +1,17 @@
+import java.util.Scanner;
+public class Main{
+    static double fahrenheit(double celsius){
+    celsius = (celsius*1.8+32);
+    return celsius;
+    }  
+
+public static void main(String[]args){
+    Scanner sc = new Scanner(System.in);
+    System.out.print("Enter the celsius: ");
+    double celsius =sc.nextDouble();
+    double fahrenheit=fahrenheit(celsius);
+    System.out.print("Enter the fahrenheit: " + fahrenheit);
+    sc.close();
+  }
+}
+
